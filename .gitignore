@@ -1,0 +1,21 @@
+# Credentials / Secrets
+.env
+
+# Local Cache Directory for Uploaded Images/Audio
+media_cache/
+
+# Python compiled bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Streamlit config/secrets (if created locally)
+.streamlit/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
