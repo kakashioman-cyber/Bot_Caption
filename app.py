@@ -280,6 +280,7 @@ language = st.selectbox(
         "Spanyol (Spanish)", 
         "Jepang (Japanese)",
         "China (Chinese)",
+        "Korea (Korean)",
         "Jawa", 
         "Sunda", 
         "Campuran (Indo-Inggris)"
